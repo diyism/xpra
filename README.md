@@ -1,9 +1,9 @@
- libxcomposite-dev  libxrandr-dev libxkbfile-dev libxres-dev libxfixes-dev  pkg-config gettext libcairo2-dev libgtk-3-dev gir1.2-gtk-3.0 python3-dev 
+ libxcomposite-dev  libxrandr-dev  libxres-dev libxfixes-dev  pkg-config gettext libcairo2-dev libgtk-3-dev gir1.2-gtk-3.0 python3-dev 
 
-已列: python3-pip libx11-dev libxtst-dev libxdamage-dev libxcursor-dev
+已列: python3-pip libx11-dev libxtst-dev libxdamage-dev libxcursor-dev libxkbfile-dev
 
     sudo apt install libxxhash-dev python3-cairo-dev python-gi-dev libgirepository-2.0-dev xvfb
-    sudo apt install python3-pip libx11-dev libxtst-dev libxdamage-dev libxcursor-dev
+    sudo apt install python3-pip libx11-dev libxtst-dev libxdamage-dev libxcursor-dev libxkbfile-dev
     #if xvfb depend conflict, first: sudo dpkg -i --force-depends xvfb_21.1.21-1_amd64.deb
     #then cp /usr/bin/Xvfb ./ ; sudo apt remove xvfb; sudo install Xvfb /usr/bin/
     #pipx install xpra
