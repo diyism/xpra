@@ -3,6 +3,8 @@
     sudo wget -O /etc/apt/sources.list.d/xpra.sources https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/trixie/xpra.sources
     sudo apt update
     sudo apt install xpra
+    #to use "--start":
+    sudo apt install xpra-x11 
 
     #old debian:
     sudo apt install libxxhash-dev python3-cairo-dev python-gi-dev libgirepository-2.0-dev xvfb
