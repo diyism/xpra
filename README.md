@@ -1,5 +1,5 @@
     sudo apt install libxxhash-dev python3-cairo-dev python-gi-dev libgirepository-2.0-dev xvfb
-    sudo apt install python3-pip libx11-dev libxtst-dev
+    sudo apt install python3-pip libx11-dev libxtst-dev libxdamage-dev
     #if xvfb depend conflict, first: sudo dpkg -i --force-depends xvfb_21.1.21-1_amd64.deb
     #then cp /usr/bin/Xvfb ./ ; sudo apt remove xvfb; sudo install Xvfb /usr/bin/
     #pipx install xpra
