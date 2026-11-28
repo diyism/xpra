@@ -4,7 +4,8 @@
     sudo apt update
     sudo apt install xpra xpra-html5
     #to use "--start":
-    sudo apt install xpra-x11 
+    sudo apt install xpra-x11
+    xpra seamless ssh://user1@<target ip> --start=pavucontrol
 
     #old debian:
     sudo apt install libxxhash-dev python3-cairo-dev python-gi-dev libgirepository-2.0-dev xvfb
