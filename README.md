@@ -5,6 +5,8 @@
     sudo apt install xpra xpra-html5
     #to use "--start":
     sudo apt install xpra-x11
+
+    #at client:
     xpra seamless ssh://user1@<target ip> --start=pavucontrol
 
     #old debian:
