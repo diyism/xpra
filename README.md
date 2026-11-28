@@ -1,7 +1,10 @@
-      libxfixes-dev  pkg-config gettext libcairo2-dev libgtk-3-dev gir1.2-gtk-3.0 python3-dev 
+    #if Debian 13 Trixie
+    sudo wget -O /usr/share/keyrings/xpra.asc https://xpra.org/xpra.asc
+    sudo wget -O /etc/apt/sources.list.d/xpra.sources https://raw.githubusercontent.com/Xpra-org/xpra/master/packaging/repos/trixie/xpra.sources
+    sudo apt update
+    sudo apt install xpra
 
-已列: python3-pip libx11-dev libxtst-dev libxdamage-dev libxcursor-dev libxkbfile-dev libxres-dev libxcomposite-dev libxrandr-dev
-
+    #old debian:
     sudo apt install libxxhash-dev python3-cairo-dev python-gi-dev libgirepository-2.0-dev xvfb
     sudo apt install python3-pip libx11-dev libxtst-dev libxdamage-dev libxcursor-dev libxkbfile-dev libxres-dev libxcomposite-dev libxrandr-dev
     #if xvfb depend conflict, first: sudo dpkg -i --force-depends xvfb_21.1.21-1_amd64.deb
