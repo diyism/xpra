@@ -64,6 +64,9 @@
     #xpra start :1 --daemon=no --bind-tcp=0.0.0.0:14500 --xvfb=/usr/bin/Xvfb --resize-display=no --start=/home/malcolm/.local/bin/dsh-netns-launch
     xpra start :1 --daemon=no --bind-tcp=0.0.0.0:14500 --xvfb=/usr/bin/Xvfb --resize-display=no --start=/opt/DeepSeek\ Harness/deepseek-harness
 
+    #手机xpra客户端:
+    https://github.com/diyism/kotlin-xpra/releases/download/0.0.1/kotlin-xpra-0.1-debug-localnet.apk
+
 1. [About](#about)
 2. [Installation](#installation)
 3. [Usage](#usage)
