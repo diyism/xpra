@@ -60,6 +60,10 @@
     ip a | grep eth0           #比如得到电脑的ip是192.168.0.102
     xpra shadow :0 --bind-tcp=0.0.0.0:9015 --daemon=no
 
+    #在电脑开服务, 手机里kotlin-xpra 应用连接上来时自动启动deepseek-harness(需要--resize-display=no, 否则手机上ds harness底部区域展示了但点击不了):
+    #xpra start :1 --daemon=no --bind-tcp=0.0.0.0:14500 --xvfb=/usr/bin/Xvfb --resize-display=no --start=/home/malcolm/.local/bin/dsh-netns-launch
+    xpra start :1 --daemon=no --bind-tcp=0.0.0.0:14500 --xvfb=/usr/bin/Xvfb --resize-display=no --start=/opt/DeepSeek\ Harness/deepseek-harness
+
 1. [About](#about)
 2. [Installation](#installation)
 3. [Usage](#usage)
