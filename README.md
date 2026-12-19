@@ -16,7 +16,8 @@
     #then cp /usr/bin/Xvfb ./ ; sudo apt remove xvfb; sudo install Xvfb /usr/bin/
     #pipx install xpra
     #pipx inject xpra python3-gi python3-gi-cairo pygobject   #如果先安装了xpra 后安装python3-gi 则需要再往pipx虚拟环境注入一下
-    #xpra --versiion    #6.4
+    #pipx inject xpra Pillow
+    #xpra --version    #6.4
 
     git clone https://github.com/Xpra-org/xpra
     cd xpra
